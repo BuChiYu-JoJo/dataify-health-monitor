@@ -1,0 +1,401 @@
+zh	介绍	概览	https://doc.dataify.com/9012689m0.md
+zh	介绍	支持	https://doc.dataify.com/9012698m0.md
+zh	数据服务	新手指南文档	https://doc.dataify.com/8824839m0.md
+zh	数据服务	云交付使用教程	https://doc.dataify.com/9596353m0.md
+zh	数据服务	MCP教程配置	https://doc.dataify.com/9142554m0.md
+zh	数据服务 > 网页采集 API	简介	https://doc.dataify.com/8850525m0.md
+zh	数据服务 > 网页采集 API	快速入门	https://doc.dataify.com/8577751m0.md
+zh	数据服务 > 网页采集 API	发送您的第一个请求	https://doc.dataify.com/8577814m0.md
+zh	数据服务 > 网页采集 API	API 请求配置	https://doc.dataify.com/8577820m0.md
+zh	数据服务 > 网页采集 API > 请求参数说明	亚马逊参数	https://doc.dataify.com/8577821m0.md
+zh	数据服务 > 网页采集 API > 请求参数说明	Walmart 参数	https://doc.dataify.com/8742187m0.md
+zh	数据服务 > 网页采集 API > 请求参数说明	eBay 参数	https://doc.dataify.com/8743315m0.md
+zh	数据服务 > 视频采集 API	简介	https://doc.dataify.com/8826827m0.md
+zh	数据服务 > 视频采集 API	快速入门	https://doc.dataify.com/8577485m0.md
+zh	数据服务 > 视频采集 API	发送您第一个请求	https://doc.dataify.com/8577486m0.md
+zh	数据服务 > 视频采集 API	API 请求构建器	https://doc.dataify.com/8582775m0.md
+zh	数据服务 > 视频采集 API	请求参数说明	https://doc.dataify.com/8593021m0.md
+zh	数据服务 > 搜索引擎 API	简介	https://doc.dataify.com/8551317m0.md
+zh	数据服务 > 搜索引擎 API	快速入门	https://doc.dataify.com/8551408m0.md
+zh	数据服务 > 搜索引擎 API	发送您的第一次请求	https://doc.dataify.com/8551412m0.md
+zh	数据服务 > 搜索引擎 API	常见问题	https://doc.dataify.com/8551326m0.md
+zh	数据服务 > 搜索引擎 API	计费说明	https://doc.dataify.com/8551409m0.md
+zh	数据服务 > 搜索引擎 API	响应代码	https://doc.dataify.com/8551411m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌搜索	https://doc.dataify.com/8560174m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌 AI mode	https://doc.dataify.com/8606669m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌新闻	https://doc.dataify.com/8609923m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌图片	https://doc.dataify.com/8625828m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌地图	https://doc.dataify.com/8628415m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌航班	https://doc.dataify.com/8629200m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌工作	https://doc.dataify.com/8629934m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌本地	https://doc.dataify.com/8638104m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌视频	https://doc.dataify.com/8638450m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌购物	https://doc.dataify.com/8646953m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌镜头	https://doc.dataify.com/8668395m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌趋势	https://doc.dataify.com/8668748m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌商店	https://doc.dataify.com/8669046m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌学术	https://doc.dataify.com/8694351m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌金融	https://doc.dataify.com/8695390m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌酒店	https://doc.dataify.com/8696990m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌专利	https://doc.dataify.com/8703563m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Google	谷歌轻量级json	https://doc.dataify.com/9714958m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Bing	Bing 搜索	https://doc.dataify.com/8586006m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Bing	Bing 地图	https://doc.dataify.com/8610194m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Bing	Bing购物	https://doc.dataify.com/8618460m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Bing	Bing 视频	https://doc.dataify.com/8619293m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Bing	Bing图片	https://doc.dataify.com/8622552m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Bing	Bing 新闻	https://doc.dataify.com/8625173m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > Yandex	Yandex	https://doc.dataify.com/8588849m0.md
+zh	数据服务 > 搜索引擎 API > 请求参数说明 > DuckDuckGo	DuckDuckGo搜索API	https://doc.dataify.com/8588869m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌搜索API	https://doc.dataify.com/8593432m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌 AI Mode	https://doc.dataify.com/9233983m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌图片API	https://doc.dataify.com/9234040m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌购物API	https://doc.dataify.com/9234049m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌视频API	https://doc.dataify.com/9234050m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌新闻API	https://doc.dataify.com/9234051m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌地图API	https://doc.dataify.com/9234141m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌镜头API	https://doc.dataify.com/9234142m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌航班API	https://doc.dataify.com/9234143m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌学术API	https://doc.dataify.com/9234144m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌酒店API	https://doc.dataify.com/9234145m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌工作API	https://doc.dataify.com/9234146m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌趋势API	https://doc.dataify.com/9234147m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌本地API	https://doc.dataify.com/9234148m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌商店API	https://doc.dataify.com/9234149m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Google	谷歌金融API	https://doc.dataify.com/9234151m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Bing	Bing搜索API	https://doc.dataify.com/8593519m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Bing	Bing地图API	https://doc.dataify.com/9255182m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Bing	Bing购物API	https://doc.dataify.com/9255184m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Bing	Bing视频API	https://doc.dataify.com/9255190m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Bing	Bing图片API	https://doc.dataify.com/9255198m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Bing	Bing新闻API	https://doc.dataify.com/9255204m0.md
+zh	数据服务 > 搜索引擎 API > 返回字段说明 > Yandex	Yandex搜索API	https://doc.dataify.com/8593557m0.md
+zh	数据服务 > Web API	简介	https://doc.dataify.com/9576930m0.md
+zh	数据服务 > Web API	快速入门	https://doc.dataify.com/9577008m0.md
+zh	数据服务 > Web API	计费说明	https://doc.dataify.com/9577780m0.md
+zh	数据服务 > Web API > 发送您的第一次请求	网页搜索 · Search API	https://doc.dataify.com/9577270m0.md
+zh	数据服务 > Web API > 发送您的第一次请求	内容提取 · Extract API	https://doc.dataify.com/9577279m0.md
+zh	数据服务 > Web API > 发送您的第一次请求	站点发现 · Map API	https://doc.dataify.com/9577294m0.md
+zh	数据服务 > Web API > 参数说明	网页搜索 · Search API	https://doc.dataify.com/9577728m0.md
+zh	数据服务 > Web API > 参数说明	站点发现 · Map API	https://doc.dataify.com/9577673m0.md
+zh	数据服务 > Web API > 参数说明	内容提取 · Extract API	https://doc.dataify.com/9577750m0.md
+zh	数据服务 > Web API > 参数说明	响应代码	https://doc.dataify.com/9577848m0.md
+zh	数据服务 > 通用采集 API	简介	https://doc.dataify.com/8541042m0.md
+zh	数据服务 > 通用采集 API	快速入门	https://doc.dataify.com/8541077m0.md
+zh	数据服务 > 通用采集 API	发送您的第一次请求	https://doc.dataify.com/8541107m0.md
+zh	数据服务 > 通用采集 API	参数说明	https://doc.dataify.com/8541108m0.md
+zh	数据服务 > 通用采集 API	计费说明	https://doc.dataify.com/8541109m0.md
+zh	数据服务 > 通用采集 API	响应代码	https://doc.dataify.com/8541110m0.md
+zh	数据服务 > 网页监控 API	简介	https://doc.dataify.com/9748777m0.md
+zh	数据服务 > 网页监控 API	快速入门	https://doc.dataify.com/9748898m0.md
+zh	数据服务 > 网页监控 API	发送您的第一次请求	https://doc.dataify.com/9748928m0.md
+zh	数据服务 > 网页监控 API	参数说明	https://doc.dataify.com/9749355m0.md
+zh	数据服务 > 网页监控 API	响应代码	https://doc.dataify.com/9749380m0.md
+zh	数据服务 > 网页监控 API	计费说明	https://doc.dataify.com/9749377m0.md
+zh	数据服务 > 常见问题	常见问题	https://doc.dataify.com/8717837m0.md
+zh	网络基础设施 > 动态网络服务 > 动态住宅网络	简介	https://doc.dataify.com/8759719m0.md
+zh	网络基础设施 > 动态网络服务 > 动态住宅网络	快速入门	https://doc.dataify.com/85515359f0.md
+zh	网络基础设施 > 动态网络服务 > 动态住宅网络 > 快速入门	账密认证	https://doc.dataify.com/8799812m0.md
+zh	网络基础设施 > 动态网络服务 > 动态住宅网络 > 快速入门	白名单	https://doc.dataify.com/8804869m0.md
+zh	网络基础设施 > 动态网络服务 > 动态住宅网络 > 快速入门	国家/地区列表	https://doc.dataify.com/8822414m0.md
+zh	网络基础设施 > 动态网络服务 > 高带宽网络	简介	https://doc.dataify.com/8759749m0.md
+zh	网络基础设施 > 动态网络服务 > 高带宽网络 > 快速入门	账户认证	https://doc.dataify.com/8874653m0.md
+zh	网络基础设施 > 动态网络服务 > 高带宽网络 > 快速入门	白名单	https://doc.dataify.com/8874654m0.md
+zh	网络基础设施 > 静态网络服务 > 静态ISP网络	简介	https://doc.dataify.com/8759756m0.md
+zh	网络基础设施 > 静态网络服务 > 静态ISP网络	快速入门	https://doc.dataify.com/8811629m0.md
+zh	网络基础设施 > 静态网络服务 > 静态数据中心	简介	https://doc.dataify.com/8759774m0.md
+zh	网络基础设施 > 静态网络服务 > 静态数据中心	快速入门	https://doc.dataify.com/8822229m0.md
+zh	公共API	介绍	https://doc.dataify.com/8826798m0.md
+zh	公共API	获取token	https://doc.dataify.com/8826848m0.md
+zh	公共API > 账户	查询积分余额	https://doc.dataify.com/8826965m0.md
+zh	公共API > 账户	查询流量余额	https://doc.dataify.com/8826954m0.md
+zh	公共API > 账户	查询流量使用记录	https://doc.dataify.com/8827012m0.md
+zh	公共API > 地理位置	获取国家列表	https://doc.dataify.com/8827017m0.md
+zh	公共API > 地理位置	获取州列表	https://doc.dataify.com/8827030m0.md
+zh	公共API > 地理位置	获取城市列表	https://doc.dataify.com/8827035m0.md
+zh	公共API > 地理位置	获取 ASN 列表	https://doc.dataify.com/8827071m0.md
+zh	公共API > 网络服务用户	更新网络服务用户信息	https://doc.dataify.com/8827432m0.md
+zh	公共API > 网络服务用户	删除网络服务用户	https://doc.dataify.com/8827484m0.md
+zh	公共API > 网络服务用户	按天查询流量使用记录	https://doc.dataify.com/8827546m0.md
+zh	公共API > 网络服务用户	按小时查询流量使用记录	https://doc.dataify.com/8827550m0.md
+zh	公共API > 白名单	读取白名单网络地址列表	https://doc.dataify.com/8830984m0.md
+zh	公共API > 白名单	创建白名单网络地址	https://doc.dataify.com/8831264m0.md
+zh	公共API > 白名单	删除白名单网络地址	https://doc.dataify.com/8831265m0.md
+zh	公共API > ISP/数据中心网络	获取网络节点列表	https://doc.dataify.com/8835866m0.md
+zh	公共API > ISP/数据中心网络	查询网络节点过期时间	https://doc.dataify.com/8844615m0.md
+zh	公共API > 动态高带宽	获取动态高带宽服务器列表	https://doc.dataify.com/8844684m0.md
+zh	公共API > 动态高带宽	重启动态高带宽服务器	https://doc.dataify.com/8844693m0.md
+zh	公共API > 动态高带宽	动态高带宽服务器续费	https://doc.dataify.com/8844698m0.md
+zh	公共API > 动态高带宽	动态高带宽升级	https://doc.dataify.com/8846009m0.md
+zh	公共API > 动态高带宽	高带宽服务器子账户白名单列表	https://doc.dataify.com/8846011m0.md
+zh	公共API > 动态高带宽	添加子账户到高带宽服务器白名单	https://doc.dataify.com/8846699m0.md
+zh	公共API > 动态高带宽	将子账户从高带宽服务器白名单删除	https://doc.dataify.com/8846895m0.md
+zh	公共API > 网页采集API	网页采集使用统计	https://doc.dataify.com/8854558m0.md
+zh	公共API > 网页采集API > 任务接口API	创建任务说明	https://doc.dataify.com/8540481m0.md
+zh	公共API > 网页采集API > 任务接口API	任务运行状态说明	https://doc.dataify.com/8854542m0.md
+zh	公共API > 网页采集API > 任务接口API	任务列表获取说明	https://doc.dataify.com/8854544m0.md
+zh	公共API > 网页采集API > 任务接口API	任务下载获取说明	https://doc.dataify.com/8854546m0.md
+zh	公共API > 网页采集API > 任务接口API	获取最新任务说明	https://doc.dataify.com/8854547m0.md
+zh	公共API > 搜索引擎API	使用统计API	https://doc.dataify.com/8537538m0.md
+zh	公共API > 搜索引擎API > 任务接口	谷歌搜索API	https://doc.dataify.com/8531423m0.md
+zh	公共API > 搜索引擎API > 任务接口	Bing搜索API	https://doc.dataify.com/8532113m0.md
+zh	公共API > 搜索引擎API > 任务接口	Yandex搜索API	https://doc.dataify.com/8532130m0.md
+zh	公共API > 搜索引擎API > 任务接口	DuckDuckGo搜索API	https://doc.dataify.com/8532143m0.md
+zh	公共API > Web API	网页搜索 · Search API	https://doc.dataify.com/9577955m0.md
+zh	公共API > Web API	内容提取 · Extract API	https://doc.dataify.com/9577959m0.md
+zh	公共API > Web API	站点发现 · Map API	https://doc.dataify.com/9577968m0.md
+zh	公共API > 网页监控 API	创建监控任务接口	https://doc.dataify.com/9749448m0.md
+zh	公共API > 网页监控 API	删除监控任务接口	https://doc.dataify.com/9749450m0.md
+zh	公共API > 网页监控 API	开启监控任务接口	https://doc.dataify.com/9749451m0.md
+zh	公共API > 网页监控 API	暂停监控任务接口	https://doc.dataify.com/9749452m0.md
+zh	公共API > 网页监控 API	查询监控任务接口	https://doc.dataify.com/9749455m0.md
+zh	公共API > 网页监控 API	查询监控记录接口	https://doc.dataify.com/9749456m0.md
+zh	公共API > 网页监控 API	编辑监控任务接口	https://doc.dataify.com/9749461m0.md
+zh	公共API > 通用采集API	获取任务接口API	https://doc.dataify.com/8540474m0.md
+zh	公共API > 通用采集API	使用统计API	https://doc.dataify.com/8545633m0.md
+zh	集成	AdsPower	https://doc.dataify.com/8882553m0.md
+zh	集成	BitBrowser	https://doc.dataify.com/8883201m0.md
+zh	集成	ClonBrowser	https://doc.dataify.com/8883216m0.md
+zh	集成	Hubstudio	https://doc.dataify.com/8883244m0.md
+zh	集成	Puppeteer	https://doc.dataify.com/8883375m0.md
+zh	集成	Playwright	https://doc.dataify.com/8883362m0.md
+zh	集成	Selenium	https://doc.dataify.com/8884561m0.md
+zh	集成	Chrome	https://doc.dataify.com/8885217m0.md
+zh	常见问题	支付问题	https://doc.dataify.com/9012736m0.md
+zh	常见问题	数据服务	https://doc.dataify.com/9012751m0.md
+zh	常见问题	网络基础设施	https://doc.dataify.com/9013037m0.md
+zh	SDK	Go SDK 使用说明	https://doc.dataify.com/9299186m0.md
+zh	SDK	JavaScript SDK 使用说明	https://doc.dataify.com/9299189m0.md
+zh	SDK	Python SDK 使用说明	https://doc.dataify.com/9299192m0.md
+zh	SDK	TypeScript SDK 使用说明	https://doc.dataify.com/9299195m0.md
+zh	CLI 命令行	概述	https://doc.dataify.com/9299672m0.md
+zh	CLI 命令行	安装	https://doc.dataify.com/9299674m0.md
+zh	CLI 命令行	命令	https://doc.dataify.com/9299675m0.md
+zh	CLI 命令行	示例	https://doc.dataify.com/9299673m0.md
+zh	CLI 命令行	常见问题	https://doc.dataify.com/9299676m0.md
+zh	MCP 服务端	概述	https://doc.dataify.com/9299688m0.md
+zh	MCP 服务端	工具	https://doc.dataify.com/9299705m0.md
+zh	MCP 服务端	使用示例	https://doc.dataify.com/9299706m0.md
+zh	MCP 服务端	数据输出格式	https://doc.dataify.com/9299707m0.md
+zh	MCP 服务端	常见问题	https://doc.dataify.com/9299709m0.md
+zh	MCP 服务端 > Agent工具配置	Codex	https://doc.dataify.com/9679437m0.md
+zh	MCP 服务端 > Agent工具配置	Claude Code	https://doc.dataify.com/9679445m0.md
+zh	MCP 服务端 > Agent工具配置	Claude Desktop	https://doc.dataify.com/9679459m0.md
+zh	MCP 服务端 > Agent工具配置	Cursor	https://doc.dataify.com/9679461m0.md
+zh	MCP 服务端 > Agent工具配置	VS Code / GitHub Copilot	https://doc.dataify.com/9679462m0.md
+zh	MCP 服务端 > Agent工具配置	Windsurf / Devin Local	https://doc.dataify.com/9679463m0.md
+zh	MCP 服务端 > Agent工具配置	Cline	https://doc.dataify.com/9679473m0.md
+zh	MCP 服务端 > Agent工具配置	Google Antigravity	https://doc.dataify.com/9679479m0.md
+zh	MCP 服务端 > Agent工具配置	 Gemini CLI	https://doc.dataify.com/9679486m0.md
+zh	MCP 服务端 > Agent工具配置	OpenClaw	https://doc.dataify.com/9679557m0.md
+zh	MCP 服务端 > Agent工具配置	CodeBuddy	https://doc.dataify.com/9679560m0.md
+zh	MCP 服务端 > Agent工具配置	WorkBuddy	https://doc.dataify.com/9679846m0.md
+zh	MCP 服务端 > Agent工具配置	阿里 Qoder / Qoder CN	https://doc.dataify.com/9679886m0.md
+zh	MCP 服务端 > Agent工具配置	阿里 Qwen Code 	https://doc.dataify.com/9679887m0.md
+zh	MCP 服务端 > Agent工具配置	月之暗面 Kimi Code	https://doc.dataify.com/9679888m0.md
+zh	MCP 服务端 > Agent工具配置	字节 Trae	https://doc.dataify.com/9679889m0.md
+zh	MCP 服务端 > Agent工具配置	字节扣子 Coze	https://doc.dataify.com/9679892m0.md
+zh	MCP 服务端 > 远程模式	快速入门	https://doc.dataify.com/9299699m0.md
+zh	MCP 服务端 > 远程模式	进阶	https://doc.dataify.com/9299703m0.md
+zh	SKILLS	SKILLS 使用说明	https://doc.dataify.com/9302652m0.md
+zh	SKILLS > Agent工具配置	WorkBuddy	https://doc.dataify.com/9681657m0.md
+en	Introduction	Overview	https://doc.dataify.com/en/9700457m0.md
+en	Introduction	Support	https://doc.dataify.com/en/9700458m0.md
+en	Data Services	Getting Started Guide	https://doc.dataify.com/en/9700459m0.md
+en	Data Services	MCP Setup Guide	https://doc.dataify.com/en/9700461m0.md
+en	Data Services	Dataify cloud delivery tutorial	https://doc.dataify.com/en/9700462m0.md
+en	Data Services > Web Scraper API	Introduction	https://doc.dataify.com/en/9700463m0.md
+en	Data Services > Web Scraper API	Quick Start Guide	https://doc.dataify.com/en/9700464m0.md
+en	Data Services > Web Scraper API	Send Your First Request	https://doc.dataify.com/en/9700465m0.md
+en	Data Services > Web Scraper API	API Request Builder	https://doc.dataify.com/en/9700466m0.md
+en	Data Services > Web Scraper API > Request Parameter Reference	Amazon Parameters	https://doc.dataify.com/en/9700467m0.md
+en	Data Services > Web Scraper API > Request Parameter Reference	EBay Parameters	https://doc.dataify.com/en/9700468m0.md
+en	Data Services > Web Scraper API > Request Parameter Reference	Walmart Parameters	https://doc.dataify.com/en/9700469m0.md
+en	Data Services > Video Scraper API	Introduction	https://doc.dataify.com/en/9700470m0.md
+en	Data Services > Video Scraper API	Quick Start Guide	https://doc.dataify.com/en/9700471m0.md
+en	Data Services > Video Scraper API	Send Your First Request	https://doc.dataify.com/en/9700472m0.md
+en	Data Services > Video Scraper API	API Request Builder	https://doc.dataify.com/en/9700473m0.md
+en	Data Services > Video Scraper API	 Request Parameter	https://doc.dataify.com/en/9700474m0.md
+en	Data Services > SERP API	Overview	https://doc.dataify.com/en/9700477m0.md
+en	Data Services > SERP API	Quick Start Guide	https://doc.dataify.com/en/9700478m0.md
+en	Data Services > SERP API	Send your first request	https://doc.dataify.com/en/9700480m0.md
+en	Data Services > SERP API	Billing Information	https://doc.dataify.com/en/9700475m0.md
+en	Data Services > SERP API	FAQ	https://doc.dataify.com/en/9700476m0.md
+en	Data Services > SERP API	Status Code	https://doc.dataify.com/en/9700479m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Search	https://doc.dataify.com/en/9700500m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Light	https://doc.dataify.com/en/9714962m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google AI Mode	https://doc.dataify.com/en/9700488m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Map	https://doc.dataify.com/en/9700496m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Scholar	https://doc.dataify.com/en/9700499m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google News	https://doc.dataify.com/en/9700497m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Lens	https://doc.dataify.com/en/9700494m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Jobs	https://doc.dataify.com/en/9700493m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Videos	https://doc.dataify.com/en/9700504m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Local	https://doc.dataify.com/en/9700495m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Trends	https://doc.dataify.com/en/9700503m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google finance	https://doc.dataify.com/en/9700489m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Flight	https://doc.dataify.com/en/9700490m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Hotel	https://doc.dataify.com/en/9700491m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Images	https://doc.dataify.com/en/9700492m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Patent	https://doc.dataify.com/en/9700498m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Shopping	https://doc.dataify.com/en/9700501m0.md
+en	Data Services > SERP API > Request Parameter Reference > Google	Google Play	https://doc.dataify.com/en/9700502m0.md
+en	Data Services > SERP API > Request Parameter Reference > Bing	Bing Search	https://doc.dataify.com/en/9700483m0.md
+en	Data Services > SERP API > Request Parameter Reference > Bing	Bing Map 	https://doc.dataify.com/en/9700481m0.md
+en	Data Services > SERP API > Request Parameter Reference > Bing	Bing News	https://doc.dataify.com/en/9700482m0.md
+en	Data Services > SERP API > Request Parameter Reference > Bing	Bing Videos	https://doc.dataify.com/en/9700484m0.md
+en	Data Services > SERP API > Request Parameter Reference > Bing	Bing Images	https://doc.dataify.com/en/9700485m0.md
+en	Data Services > SERP API > Request Parameter Reference > Bing	Bing Shopping	https://doc.dataify.com/en/9700486m0.md
+en	Data Services > SERP API > Request Parameter Reference > DuckDuckGo	DuckDuckGo	https://doc.dataify.com/en/9700487m0.md
+en	Data Services > SERP API > Request Parameter Reference > Yandex	Yandex	https://doc.dataify.com/en/9700505m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Search	https://doc.dataify.com/en/9700516m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google AI Mode	https://doc.dataify.com/en/9700513m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Images	https://doc.dataify.com/en/9700514m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Shopping 	https://doc.dataify.com/en/9700515m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google videos	https://doc.dataify.com/en/9700517m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google news	https://doc.dataify.com/en/9700518m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Map	https://doc.dataify.com/en/9700519m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Lens	https://doc.dataify.com/en/9700520m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Flight	https://doc.dataify.com/en/9700521m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Scholar	https://doc.dataify.com/en/9700522m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Hotel	https://doc.dataify.com/en/9700523m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Jobs	https://doc.dataify.com/en/9700524m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Trends	https://doc.dataify.com/en/9700525m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Local	https://doc.dataify.com/en/9700526m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Play	https://doc.dataify.com/en/9700527m0.md
+en	Data Services > SERP API > Response Field Reference > Google	Google Finance	https://doc.dataify.com/en/9700528m0.md
+en	Data Services > SERP API > Response Field Reference > Bing	Bing search	https://doc.dataify.com/en/9700509m0.md
+en	Data Services > SERP API > Response Field Reference > Bing	Bing Map	https://doc.dataify.com/en/9700506m0.md
+en	Data Services > SERP API > Response Field Reference > Bing	Bing Shopping	https://doc.dataify.com/en/9700507m0.md
+en	Data Services > SERP API > Response Field Reference > Bing	Bing Video	https://doc.dataify.com/en/9700508m0.md
+en	Data Services > SERP API > Response Field Reference > Bing	Bing Images	https://doc.dataify.com/en/9700510m0.md
+en	Data Services > SERP API > Response Field Reference > Bing	Bing News	https://doc.dataify.com/en/9700512m0.md
+en	Data Services > SERP API > Response Field Reference > Yandex	Yandex	https://doc.dataify.com/en/9700529m0.md
+en	Data Services > Web API	Overview	https://doc.dataify.com/en/9700530m0.md
+en	Data Services > Web API	Quick Start	https://doc.dataify.com/en/9700531m0.md
+en	Data Services > Web API	Billing Information	https://doc.dataify.com/en/9700532m0.md
+en	Data Services > Web API > Send Your First Request	Search API	https://doc.dataify.com/en/9700539m0.md
+en	Data Services > Web API > Send Your First Request	Extract API	https://doc.dataify.com/en/9700537m0.md
+en	Data Services > Web API > Send Your First Request	Map API	https://doc.dataify.com/en/9700538m0.md
+en	Data Services > Web API > Parameter Reference	Search API	https://doc.dataify.com/en/9700536m0.md
+en	Data Services > Web API > Parameter Reference	Export API	https://doc.dataify.com/en/9700533m0.md
+en	Data Services > Web API > Parameter Reference	Map API	https://doc.dataify.com/en/9700534m0.md
+en	Data Services > Web API > Parameter Reference	Response code	https://doc.dataify.com/en/9700535m0.md
+en	Data Services > Monitor API	Overview	https://doc.dataify.com/en/9749404m0.md
+en	Data Services > Monitor API	Quick Start	https://doc.dataify.com/en/9749415m0.md
+en	Data Services > Monitor API	Send Your First Request	https://doc.dataify.com/en/9749440m0.md
+en	Data Services > Monitor API	Parameter Reference	https://doc.dataify.com/en/9749443m0.md
+en	Data Services > Monitor API	Response code	https://doc.dataify.com/en/9749444m0.md
+en	Data Services > Monitor API	Billing Information	https://doc.dataify.com/en/9749445m0.md
+en	Data Services > Web Unlocker API	Overview	https://doc.dataify.com/en/9700540m0.md
+en	Data Services > Web Unlocker API	Quick Start	https://doc.dataify.com/en/9700543m0.md
+en	Data Services > Web Unlocker API	Send Your First Request	https://doc.dataify.com/en/9700545m0.md
+en	Data Services > Web Unlocker API	Parameter Reference	https://doc.dataify.com/en/9700542m0.md
+en	Data Services > Web Unlocker API	Billing Information	https://doc.dataify.com/en/9700541m0.md
+en	Data Services > Web Unlocker API	Response code	https://doc.dataify.com/en/9700544m0.md
+en	Data Services > FAQ	Frequently Asked Questions	https://doc.dataify.com/en/9700546m0.md
+en	Network Infrastructure > Dynamic Network Services > Dynamic Residential Network	Introduction	https://doc.dataify.com/en/9700628m0.md
+en	Network Infrastructure > Dynamic Network Services > Dynamic Residential Network > Quick Start	Account and Password Authentication	https://doc.dataify.com/en/9700629m0.md
+en	Network Infrastructure > Dynamic Network Services > Dynamic Residential Network > Quick Start	Whitelist	https://doc.dataify.com/en/9700631m0.md
+en	Network Infrastructure > Dynamic Network Services > Dynamic Residential Network > Quick Start	List of countries/regions	https://doc.dataify.com/en/9700630m0.md
+en	Network Infrastructure > Dynamic Network Services > High bandwidth network	Introduction	https://doc.dataify.com/en/9700633m0.md
+en	Network Infrastructure > Dynamic Network Services > High bandwidth network > Quick Start	Account Verification	https://doc.dataify.com/en/9700634m0.md
+en	Network Infrastructure > Dynamic Network Services > High bandwidth network > Quick Start	Whitelist	https://doc.dataify.com/en/9700635m0.md
+en	Network Infrastructure > Static Network Services > Static ISP Network	Introduction	https://doc.dataify.com/en/9700638m0.md
+en	Network Infrastructure > Static Network Services > Static ISP Network	Quick Start	https://doc.dataify.com/en/9700639m0.md
+en	Network Infrastructure > Static Network Services > Static Data Center	Introduction	https://doc.dataify.com/en/9700636m0.md
+en	Network Infrastructure > Static Network Services > Static Data Center	Quick Start	https://doc.dataify.com/en/9700637m0.md
+en	Public API	Overview	https://doc.dataify.com/en/9700548m0.md
+en	Public API	Get Token	https://doc.dataify.com/en/9700547m0.md
+en	Public API > Account	Query Credit Balance	https://doc.dataify.com/en/9700551m0.md
+en	Public API > Account	Query Traffic Balance	https://doc.dataify.com/en/9700549m0.md
+en	Public API > Account	Query Traffic Usage Records	https://doc.dataify.com/en/9700550m0.md
+en	Public API > Geolocation	Get Country Lists	https://doc.dataify.com/en/9700564m0.md
+en	Public API > Geolocation	Get State Lists	https://doc.dataify.com/en/9700565m0.md
+en	Public API > Geolocation	Get City Lists	https://doc.dataify.com/en/9700563m0.md
+en	Public API > Geolocation	Get ASN Lists	https://doc.dataify.com/en/9700562m0.md
+en	Public API > Network Service Users	Update user information	https://doc.dataify.com/en/9700571m0.md
+en	Public API > Network Service Users	Delete user	https://doc.dataify.com/en/9700568m0.md
+en	Public API > Network Service Users	Daily Traffic Usage Records	https://doc.dataify.com/en/9700569m0.md
+en	Public API > Network Service Users	Hourly Traffic Usage Records	https://doc.dataify.com/en/9700570m0.md
+en	Public API > Whitelist	Query whitelist list	https://doc.dataify.com/en/9700554m0.md
+en	Public API > Whitelist	Add to Whitelist	https://doc.dataify.com/en/9700552m0.md
+en	Public API > Whitelist	Remove from Whitelist	https://doc.dataify.com/en/9700553m0.md
+en	Public API > ISP / Datacenter Proxies	Get a list of network nodes	https://doc.dataify.com/en/9700567m0.md
+en	Public API > ISP / Datacenter Proxies	Query network nodes expired	https://doc.dataify.com/en/9700566m0.md
+en	Public API > Dynamic High Bandwidth	Get a list of dynamic high-bandwidth servers	https://doc.dataify.com/en/9700555m0.md
+en	Public API > Dynamic High Bandwidth	Restart dynamic high-bandwidth server	https://doc.dataify.com/en/9700556m0.md
+en	Public API > Dynamic High Bandwidth	Renewal for Dynamic High-Bandwidth Servers	https://doc.dataify.com/en/9700557m0.md
+en	Public API > Dynamic High Bandwidth	Dynamic High-Bandwidth Upgrade	https://doc.dataify.com/en/9700558m0.md
+en	Public API > Dynamic High Bandwidth	Whitelist for High-Bandwidth Server Sub-accounts	https://doc.dataify.com/en/9700559m0.md
+en	Public API > Dynamic High Bandwidth	Add sub-accounts to the high-bandwidth server whitelist	https://doc.dataify.com/en/9700560m0.md
+en	Public API > Dynamic High Bandwidth	Remove the sub-account from the high-bandwidth server whitelist.	https://doc.dataify.com/en/9700561m0.md
+en	Public API > Web Scraper API	Usage Statistics	https://doc.dataify.com/en/9700580m0.md
+en	Public API > Web Scraper API > Task API	Create Task Instructions	https://doc.dataify.com/en/9700581m0.md
+en	Public API > Web Scraper API > Task API	Task Execution Status Description	https://doc.dataify.com/en/9700583m0.md
+en	Public API > Web Scraper API > Task API	Task List Retrieval Instructions	https://doc.dataify.com/en/9700584m0.md
+en	Public API > Web Scraper API > Task API	Task Download Instructions	https://doc.dataify.com/en/9700582m0.md
+en	Public API > Web Scraper API > Task API	Get Latest Task Instructions	https://doc.dataify.com/en/9700585m0.md
+en	Public API > SERP API	Interface Information	https://doc.dataify.com/en/9700572m0.md
+en	Public API > SERP API > Task API	Google search API	https://doc.dataify.com/en/9700575m0.md
+en	Public API > SERP API > Task API	Bing Search API	https://doc.dataify.com/en/9700573m0.md
+en	Public API > SERP API > Task API	 Duckduckgo search API	https://doc.dataify.com/en/9700574m0.md
+en	Public API > SERP API > Task API	Yandex search API	https://doc.dataify.com/en/9700576m0.md
+en	Public API > Web API	Search API	https://doc.dataify.com/en/9700579m0.md
+en	Public API > Web API	Extract API	https://doc.dataify.com/en/9700577m0.md
+en	Public API > Web API	Map API	https://doc.dataify.com/en/9700578m0.md
+en	Public API > Monitor API	Create Monitoring Task	https://doc.dataify.com/en/9749481m0.md
+en	Public API > Monitor API	Delete Monitor Task	https://doc.dataify.com/en/9749489m0.md
+en	Public API > Monitor API	Resume Monitor Task	https://doc.dataify.com/en/9749503m0.md
+en	Public API > Monitor API	Pause Monitor Task	https://doc.dataify.com/en/9749512m0.md
+en	Public API > Monitor API	Get Monitor Task	https://doc.dataify.com/en/9749515m0.md
+en	Public API > Monitor API	Get Monitor Records	https://doc.dataify.com/en/9749520m0.md
+en	Public API > Monitor API	Update Monitor Task	https://doc.dataify.com/en/9749526m0.md
+en	Public API > Web Unlocker API	Get Task Interface API	https://doc.dataify.com/en/9700586m0.md
+en	Public API > Web Unlocker API	Using the statistics API	https://doc.dataify.com/en/9700587m0.md
+en	Integrations	AdsPower	https://doc.dataify.com/en/9700588m0.md
+en	Integrations	BitBrowser	https://doc.dataify.com/en/9700589m0.md
+en	Integrations	ClonBrowser	https://doc.dataify.com/en/9700590m0.md
+en	Integrations	Hubstudio	https://doc.dataify.com/en/9700591m0.md
+en	Integrations	Puppeteer	https://doc.dataify.com/en/9700592m0.md
+en	Integrations	Playwright	https://doc.dataify.com/en/9700593m0.md
+en	Integrations	Selenium	https://doc.dataify.com/en/9700595m0.md
+en	Integrations	Chrome	https://doc.dataify.com/en/9700594m0.md
+en	FAQ	Payment Issues	https://doc.dataify.com/en/9700598m0.md
+en	FAQ	Data Services	https://doc.dataify.com/en/9700596m0.md
+en	FAQ	Network Infrastructure	https://doc.dataify.com/en/9700597m0.md
+en	SDK	Go SDK Guide	https://doc.dataify.com/en/9706328m0.md
+en	SDK	JavaScript SDK Guide	https://doc.dataify.com/en/9706332m0.md
+en	SDK	Python SDK Guide	https://doc.dataify.com/en/9706334m0.md
+en	SDK	TypeScript SDK Guide	https://doc.dataify.com/en/9706358m0.md
+en	CLI	Overview	https://doc.dataify.com/en/9706538m0.md
+en	CLI	Installation	https://doc.dataify.com/en/9706552m0.md
+en	CLI	Commands	https://doc.dataify.com/en/9706554m0.md
+en	CLI	Usage Examples	https://doc.dataify.com/en/9706556m0.md
+en	CLI	FAQ	https://doc.dataify.com/en/9706561m0.md
+en	MCP Server	Overview	https://doc.dataify.com/en/9706614m0.md
+en	MCP Server	Tools	https://doc.dataify.com/en/9706616m0.md
+en	MCP Server	Usage Examples	https://doc.dataify.com/en/9706617m0.md
+en	MCP Server	Output Format	https://doc.dataify.com/en/9706620m0.md
+en	MCP Server	FAQ	https://doc.dataify.com/en/9706621m0.md
+en	MCP Server > Agent Setup	Codex	https://doc.dataify.com/en/9706624m0.md
+en	MCP Server > Agent Setup	Claude Code	https://doc.dataify.com/en/9706625m0.md
+en	MCP Server > Agent Setup	Claude Desktop	https://doc.dataify.com/en/9706626m0.md
+en	MCP Server > Agent Setup	Cursor	https://doc.dataify.com/en/9706629m0.md
+en	MCP Server > Agent Setup	VS Code / GitHub Copilot	https://doc.dataify.com/en/9706630m0.md
+en	MCP Server > Agent Setup	Windsurf / Devin Local	https://doc.dataify.com/en/9706631m0.md
+en	MCP Server > Agent Setup	Cline	https://doc.dataify.com/en/9706632m0.md
+en	MCP Server > Agent Setup	Google Antigravity	https://doc.dataify.com/en/9706633m0.md
+en	MCP Server > Agent Setup	Gemini CLI	https://doc.dataify.com/en/9706636m0.md
+en	MCP Server > Agent Setup	OpenClaw	https://doc.dataify.com/en/9706637m0.md
+en	MCP Server > Agent Setup	CodeBuddy	https://doc.dataify.com/en/9706891m0.md
+en	MCP Server > Agent Setup	WorkBuddy	https://doc.dataify.com/en/9706892m0.md
+en	MCP Server > Agent Setup	Alibaba Qoder / Qoder CN	https://doc.dataify.com/en/9706893m0.md
+en	MCP Server > Agent Setup	Alibaba Qwen Code	https://doc.dataify.com/en/9706894m0.md
+en	MCP Server > Agent Setup	Moonshot AI Kimi Code	https://doc.dataify.com/en/9706895m0.md
+en	MCP Server > Agent Setup	ByteDance Trae	https://doc.dataify.com/en/9706896m0.md
+en	MCP Server > Agent Setup	ByteDance Coze	https://doc.dataify.com/en/9706898m0.md
+en	MCP Server > Remote Mode	Quick Start	https://doc.dataify.com/en/9706899m0.md
+en	MCP Server > Remote Mode	Advanced	https://doc.dataify.com/en/9706901m0.md
+en	SKILLS	Guide	https://doc.dataify.com/en/9706909m0.md
+en	SKILLS > Agent Setup	WorkBuddy	https://doc.dataify.com/en/9706989m0.md

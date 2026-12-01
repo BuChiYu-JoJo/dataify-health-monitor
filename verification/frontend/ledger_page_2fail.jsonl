@@ -1,0 +1,2 @@
+{"biz_code": null, "check_id": "page.www.mcp", "error": "fixture", "kind": "page", "latency_ms": null, "location": null, "method": "GET", "mode": "page", "outcome": "failure", "status": 500, "ts": 1796110681.611935, "url": "https://example.invalid/"}
+{"biz_code": null, "check_id": "page.www.mcp", "error": "fixture", "kind": "page", "latency_ms": null, "location": null, "method": "GET", "mode": "page", "outcome": "failure", "status": 500, "ts": 1796110741.611935, "url": "https://example.invalid/"}

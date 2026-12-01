@@ -1,0 +1,61 @@
+page.www.home                              off page page_get     GET  https://www.dataify.com/  
+page.www.products                          on  page page_get     GET  https://www.dataify.com/products  
+page.www.products.search                   on  page page_get     GET  https://www.dataify.com/products/search  
+page.www.products.extract                  on  page page_get     GET  https://www.dataify.com/products/extract  
+page.www.products.map                      on  page page_get     GET  https://www.dataify.com/products/map  
+page.www.products.serp-api                 on  page page_get     GET  https://www.dataify.com/products/serp-api  
+page.www.products.web-scraper              on  page page_get     GET  https://www.dataify.com/products/web-scraper  
+page.www.products.scrapers                 on  page page_get     GET  https://www.dataify.com/products/scrapers  
+page.www.products.universal-scraping       on  page page_get     GET  https://www.dataify.com/products/universal-scraping  
+page.www.products.video-scraping           on  page page_get     GET  https://www.dataify.com/products/video-scraping  
+page.www.products.video-search             on  page page_get     GET  https://www.dataify.com/products/video-search  
+page.www.products.proxies                  on  page page_get     GET  https://www.dataify.com/products/proxies  
+page.www.dataset                           on  page page_get     GET  https://www.dataify.com/products/dataset  
+page.www.dataset.store                     on  page page_get     GET  https://www.dataify.com/products/dataset/store  
+page.www.pricing                           on  page page_get     GET  https://www.dataify.com/pricing  
+page.www.mcp                               on  page page_get     GET  https://www.dataify.com/mcp  
+page.doc.home                              on  page page_get     GET  https://doc.dataify.com/  
+page.doc.llms-txt                          on  page page_get     GET  https://doc.dataify.com/llms.txt  
+page.doc.intro.web-api                     on  page page_get     GET  https://doc.dataify.com/9576930m0  
+page.doc.intro.serp                        on  page page_get     GET  https://doc.dataify.com/8551317m0  
+page.doc.intro.web-scraping                on  page page_get     GET  https://doc.dataify.com/8850525m0  
+page.doc.intro.video                       on  page page_get     GET  https://doc.dataify.com/8826827m0  
+page.doc.intro.unlocker                    on  page page_get     GET  https://doc.dataify.com/8541042m0  
+page.doc.intro.web-monitor                 on  page page_get     GET  https://doc.dataify.com/9748777m0  
+page.doc.intro.mcp                         on  page page_get     GET  https://doc.dataify.com/9299688m0  
+page.doc.intro.getting-started             on  page page_get     GET  https://doc.dataify.com/8824839m0  
+page.doc.intro.public-api                  on  page page_get     GET  https://doc.dataify.com/8826798m0  
+page.dash.home                             on  page page_get     GET  https://dashboard.dataify.com/  不登录，只探测能否打开。
+page.dash.login                            on  page page_get     GET  https://dashboard.dataify.com/login  不登录，只探测能否打开。
+page.dash.register                         on  page page_get     GET  https://dashboard.dataify.com/register  不登录，只探测能否打开。
+page.dash.quick-start                      on  page page_get     GET  https://dashboard.dataify.com/quick-start  不登录，只探测能否打开。Quick Start 两种写法均列为检查；路径未确认为同一页
+page.dash.dashboard.quick-start            on  page page_get     GET  https://dashboard.dataify.com/dashboard/quick-start  不登录，只探测能否打开。Quick Start 两种写法均列为检查；路径未确认为同一页
+page.dash.mcp-config                       on  page page_get     GET  https://dashboard.dataify.com/mcp-config  不登录，只探测能否打开。
+page.dash.web-api.search                   on  page page_get     GET  https://dashboard.dataify.com/web-api?tool=search  不登录，只探测能否打开。
+page.dash.api-store                        on  page page_get     GET  https://dashboard.dataify.com/dashboard/api-store  不登录，只探测能否打开。
+page.dash.video-api.collect                on  page page_get     GET  https://dashboard.dataify.com/video-api/collect  不登录，只探测能否打开。
+api.webapi.search                          on  api  reachability POST https://aiwebapi.dataify.com/search  
+api.webapi.extract                         on  api  reachability POST https://aiwebapi.dataify.com/extract  
+api.webapi.map                             on  api  reachability POST https://aiwebapi.dataify.com/map  
+api.serp.request                           on  api  reachability POST https://scraperapi.dataify.com/request  
+api.scraping.builder                       on  api  reachability POST https://scraperapi.dataify.com/builder  无凭证空请求体，仅探可达性，不得产生任务
+api.scraping.tasks_status                  on  api  none         GET  (未确认/不拼接)  Host 未确认；live 禁止猜 Host
+api.scraping.tasks_list                    on  api  none         GET  (未确认/不拼接)  Host 未确认；live 禁止猜 Host
+api.scraping.get_latest_task_status        on  api  none         GET  (未确认/不拼接)  Host 未确认；live 禁止猜 Host
+api.scraping.tasks_download                on  api  none         GET  (未确认/不拼接)  仅 download 页给出 Host api.dataify.com；方法/完整路径本目录不拼接，本轮不 live
+api.video.builder                          on  api  none         POST https://scraperapi.dataify.com/builder  文档另有 ?platform=1 写法；与网页采集 builder 同 URL，可达性不重复打；任务查询是否复用网页采集接口未确认
+api.unlocker.request                       on  api  reachability POST https://webunlocker.dataify.com/request  
+api.mcp.http                               on  api  reachability POST https://mcp.dataify.com/mcp  live 只发 initialize（无凭证），禁止 tools/call 业务工具与账户/统计类工具
+api.mcp.sse                                on  api  reachability GET  https://mcp.dataify.com/sse  只读响应头即关闭连接
+api.proxy.ingress                          on  api  none         GET  (未确认/不拼接)  文档示例入口非唯一保证入口；本轮未购买，禁止实连付费代理，只做夹具/阈值验证
+api.watch.jobs_create                      on  api  none         POST https://aiwebapi.dataify.com/watch/jobs/create  写操作，禁止 live
+api.watch.jobs_delete                      on  api  none         POST https://aiwebapi.dataify.com/watch/jobs/delete  写操作，禁止 live
+api.watch.jobs_resume                      on  api  none         POST https://aiwebapi.dataify.com/watch/jobs/resume  写操作，禁止 live
+api.watch.jobs_pause                       on  api  none         POST https://aiwebapi.dataify.com/watch/jobs/pause  写操作，禁止 live
+api.watch.jobs_update                      on  api  none         POST https://aiwebapi.dataify.com/watch/jobs/update  写操作，禁止 live
+api.watch.jobs_list                        on  api  reachability POST https://aiwebapi.dataify.com/watch/jobs/list  list 类，仅无凭证探可达性
+api.watch.checks_list                      on  api  reachability POST https://aiwebapi.dataify.com/watch/checks/list  list 类，仅无凭证探可达性
+
+total=57 pages=36 api=21 fixture_only=11 disabled=1
+config=/workspace/dataify-health-monitor/verification/frontend/config.json registered=57 disabled=1 thresholds_changed={"api_min_success_rate_pct": 90, "page_consecutive_failures": 2}
+thresholds={"api_consecutive_failures": 3, "api_min_success_rate_pct": 90, "api_window_s": 300, "http5xx_consecutive": 3, "http5xx_max_ratio_pct": 1, "page_consecutive_failures": 2, "page_interval_s": 60}

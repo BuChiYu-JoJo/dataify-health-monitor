@@ -1,0 +1,19 @@
+ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+ui 127.0.0.1 - "GET / HTTP/1.1" 200 -
+ui 127.0.0.1 - "GET /api/config HTTP/1.1" 200 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 200 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 200 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 200 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 200 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 200 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "POST /api/config HTTP/1.1" 400 -
+ui 127.0.0.1 - "GET /api/alerts HTTP/1.1" 200 -
+配置前端：http://127.0.0.1:18765/  （Ctrl-C 退出）
+覆盖文件：/workspace/dataify-health-monitor/verification/frontend/config.json
+内部自用，仅本机。部署位置与访问入口、访问控制仍未拍，本刀不定。告知通道未接线（outbox: unsent_no_channel）。

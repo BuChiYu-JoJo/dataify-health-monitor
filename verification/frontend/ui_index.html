@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>Dataify 先自用监控 · 配置（内部）</title>
+<style>
+body{font:13px/1.4 system-ui,sans-serif;margin:16px;color:#222}
+table{border-collapse:collapse;margin:6px 0}td,th{border:1px solid #ccc;padding:2px 5px;text-align:left;vertical-align:top}
+th{background:#f3f3f3}tr.off td{color:#999;background:#fafafa}input.u{width:30em}input.n{width:18em}
+input.t{width:7em}#msg{white-space:pre-wrap;padding:6px 8px;margin:8px 0;display:none}
+.ok{background:#e3f6e3;display:block!important}.err{background:#fde2e2;display:block!important}
+.note{color:#555}code{background:#f3f3f3;padding:0 3px}
+</style></head><body>
+<h1>Dataify 先自用监控 · 配置</h1>
+<p class="note" id="notice">内部自用，仅本机。部署位置与访问入口、访问控制仍未拍，本刀不定。告知通道未接线（outbox: unsent_no_channel）。</p>
+<p class="note">覆盖文件 <code id="path"></code>（最近写入 <span id="upd"></span>）。CLI 的
+<code>catalog / probe / evaluate / loop</code> 读同一份；不启本页也照常生效。</p>
+<div id="msg"></div>
+
+<h2>阈值（只有一套默认，不按线分别定数）</h2>
+<table id="th"><tr><th>项</th><th>已拍默认</th><th>当前生效</th><th>调整为</th></tr></table>
+<button id="saveTh">保存阈值</button> <button id="resetTh">全部恢复已拍默认</button>
+<p class="note">成功率与 5xx 占比只用于接口类，不套到页面类；页面类只看连续失败。没有响应时间 / 额度阈值。
+无凭证可达性记录（mode=reachability）不进入业务成功率与 5xx 判定。</p>
+
+<h2>目录（<span id="cnt"></span>）</h2>
+<p class="note">只能启停已登记项、在该项已确认 Host 内调整 URL、改备注。不能新增 / 删除项，
+不能改 id / kind / line，不能改 live 方式；写操作、未确认 Host、无 URL 的项不可 live。</p>
+<table id="cat"><tr><th>启用</th><th>id</th><th>kind</th><th>line</th><th>名称</th><th>live</th>
+<th>URL</th><th>备注</th><th></th></tr></table>
+
+<h2>与当前目录相关的告警（只读，点到为止）</h2>
+<div id="alerts"></div>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+function el(tag, props, ...kids) {
+  const e = document.createElement(tag); Object.assign(e, props || {});
+  for (const k of kids) e.append(k); return e;
+}
+function msg(ok, text) { const m = $("#msg"); m.className = ok ? "ok" : "err"; m.textContent = text; }
+async function call(method, path, body) {
+  const r = await fetch(path, {method, headers: {"Content-Type": "application/json"},
+                               body: body === undefined ? undefined : JSON.stringify(body)});
+  return [r.ok, await r.json()];
+}
+async function post(patch) {
+  const [ok, j] = await call("POST", "/api/config", patch);
+  if (ok) { msg(true, "已保存，已写入有效配置。"); render(j); loadAlerts(); }
+  else msg(false, "被拒绝，未写入有效配置：\n" + (j.errors || []).join("\n"));
+}
+function td(...kids) { return el("td", {}, ...kids); }
+function clear(t) { while (t.rows.length > 1) t.deleteRow(1); }
+function render(v) {
+  $("#path").textContent = v.config_path;
+  $("#upd").textContent = v.updated_at || "（未改过，全部为内置 / 已拍默认）";
+  const th = $("#th"); clear(th);
+  for (const t of v.thresholds) {
+    const inp = el("input", {className: "t", type: "number", step: "any", value: t.effective});
+    inp.dataset.key = t.key;
+    th.append(el("tr", {}, td(t.label + " (" + t.key + ")"), td(String(t.default)),
+                 td(String(t.effective)), td(inp)));
+  }
+  $("#cnt").textContent = "已登记 " + v.counts.registered + "，停用 " + v.counts.disabled +
+                          "，参与探测与判定 " + v.counts.active;
+  const cat = $("#cat"); clear(cat);
+  for (const c of v.checks) {
+    const cb = el("input", {type: "checkbox", checked: c.enabled});
+    cb.onchange = () => post({catalog: {[c.id]: {enabled: cb.checked}}});
+    const u = el("input", {className: "u", value: c.url || "", disabled: !c.url_adjustable,
+                           title: c.url_adjustable ? "内置：" + c.builtin_url : "不可调整（无 URL / Host 未确认）"});
+    const n = el("input", {className: "n", value: c.notes || ""});
+    const save = el("button", {textContent: "保存"});
+    save.onclick = () => {
+      const e = {notes: n.value}; if (c.url_adjustable) e.url = u.value;
+      post({catalog: {[c.id]: e}});
+    };
+    const reset = el("button", {textContent: "恢复内置"});
+    reset.onclick = () => post({catalog: {[c.id]: {enabled: null, url: null, notes: null}}});
+    cat.append(el("tr", {className: c.enabled ? "" : "off"}, td(cb), td(c.id), td(c.kind),
+                  td(c.line), td(c.name), td(c.live + (c.live === "none" ? "（禁止 live）" : "")),
+                  td(u), td(n), td(save, " ", reset)));
+  }
+}
+async function loadAlerts() {
+  const [ok, j] = await call("GET", "/api/alerts");
+  const box = $("#alerts"); box.textContent = "";
+  if (!ok) { box.textContent = (j.errors || []).join("; "); return; }
+  const act = Object.entries(j.active);
+  box.append(el("p", {textContent: "当前 firing：" + (act.length ? act.map(([k, v]) => k + " → " + v.join(", ")).join("；") : "无")}));
+  const t = el("table", {}, el("tr", {}, ...["时间", "事件", "检查项", "规则", "outbox 状态"].map(h => el("th", {textContent: h}))));
+  for (const r of j.recent)
+    t.append(el("tr", {}, td(new Date(r.created_at * 1000).toLocaleString()), td(r.event),
+                td(r.check_id), td(r.rule), td(r.status)));
+  box.append(el("p", {textContent: "outbox 最近 " + j.recent.length + " 条 firing / resolved："}), t);
+}
+async function load() {
+  const [ok, j] = await call("GET", "/api/config");
+  if (ok) render(j); else msg(false, "有效配置不合法：\n" + (j.errors || []).join("\n"));
+  loadAlerts();
+}
+$("#saveTh").onclick = () => {
+  const p = {};
+  for (const i of document.querySelectorAll("#th input")) p[i.dataset.key] = i.value === "" ? NaN : Number(i.value);
+  for (const k in p) if (Number.isNaN(p[k])) { msg(false, "被拒绝：" + k + " 不是数字"); return; }
+  post({thresholds: p});
+};
+$("#resetTh").onclick = () => {
+  const p = {}; for (const i of document.querySelectorAll("#th input")) p[i.dataset.key] = null;
+  post({thresholds: p});
+};
+load();
+</script>
+</body></html>

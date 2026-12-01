@@ -1,0 +1,8 @@
+config=/workspace/dataify-health-monitor/verification/frontend/config.json registered=57 disabled=0 thresholds_changed={}
+firing page.www.home page_consecutive_failures {'log': 'logged_only', 'outbox': 'unsent_no_channel'}
+firing page.www.mcp page_consecutive_failures {'log': 'logged_only', 'outbox': 'unsent_no_channel'}
+alerts_emitted=2
+
+STDERR
+WARNING dataify_monitor.alerts ALERT firing page.www.home page_consecutive_failures {"at": 1796110742.7939627, "check_id": "page.www.home", "detail": {"consecutive": 3, "errors": ["fixture", "fixture", "fixture"], "statuses": [500, 500, 500]}, "event": "firing", "kind": "page", "rule": "page_consecutive_failures", "url": "https://www.dataify.com/"}
+WARNING dataify_monitor.alerts ALERT firing page.www.mcp page_consecutive_failures {"at": 1796110742.7939627, "check_id": "page.www.mcp", "detail": {"consecutive": 3, "errors": ["fixture", "fixture", "fixture"], "statuses": [500, 500, 500]}, "event": "firing", "kind": "page", "rule": "page_consecutive_failures", "url": "https://www.dataify.com/mcp"}

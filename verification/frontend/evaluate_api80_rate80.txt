@@ -1,0 +1,2 @@
+config=/workspace/dataify-health-monitor/verification/frontend/config.json registered=57 disabled=1 thresholds_changed={"page_consecutive_failures": 2}
+alerts_emitted=0

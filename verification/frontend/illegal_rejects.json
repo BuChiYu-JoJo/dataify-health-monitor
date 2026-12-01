@@ -1,0 +1,117 @@
+[
+ {
+  "name": "page_rate",
+  "patch": {
+   "thresholds": {
+    "page_min_success_rate_pct": 80
+   }
+  },
+  "http": 400,
+  "errors": [
+   "thresholds.page_min_success_rate_pct: 成功率 80% / 5xx 占比 1% 只用于接口类，不套到页面类"
+  ],
+  "needle": "不套到页面类",
+  "file_unchanged": true,
+  "pass": true
+ },
+ {
+  "name": "page_5xx",
+  "patch": {
+   "thresholds": {
+    "page_http5xx_max_ratio_pct": 1
+   }
+  },
+  "http": 400,
+  "errors": [
+   "thresholds.page_http5xx_max_ratio_pct: 成功率 80% / 5xx 占比 1% 只用于接口类，不套到页面类"
+  ],
+  "needle": "不套到页面类",
+  "file_unchanged": true,
+  "pass": true
+ },
+ {
+  "name": "by_line",
+  "patch": {
+   "thresholds": {
+    "官网": {
+     "page_consecutive_failures": 2
+    }
+   }
+  },
+  "http": 400,
+  "errors": [
+   "thresholds.官网: 只有一套默认，不按线 / 按项分别定数"
+  ],
+  "needle": "不按线",
+  "file_unchanged": true,
+  "pass": true
+ },
+ {
+  "name": "open_live",
+  "patch": {
+   "catalog": {
+    "api.watch.jobs_create": {
+     "live": "reachability"
+    }
+   }
+  },
+  "http": 400,
+  "errors": [
+   "catalog.api.watch.jobs_create.live: 内置 live=none（写操作，禁止 live），不得改成可 live"
+  ],
+  "needle": "不得改成可 live",
+  "file_unchanged": true,
+  "pass": true
+ },
+ {
+  "name": "new_item",
+  "patch": {
+   "catalog": {
+    "page.www.blog": {
+     "enabled": true
+    }
+   }
+  },
+  "http": 400,
+  "errors": [
+   "catalog.page.www.blog: 未登记项，不得新增或补进目录"
+  ],
+  "needle": "未登记项",
+  "file_unchanged": true,
+  "pass": true
+ },
+ {
+  "name": "change_line",
+  "patch": {
+   "catalog": {
+    "page.www.dataset": {
+     "line": "数据集"
+    }
+   }
+  },
+  "http": 400,
+  "errors": [
+   "catalog.page.www.dataset.line: 不得改 id / kind / line 归属"
+  ],
+  "needle": "归属",
+  "file_unchanged": true,
+  "pass": true
+ },
+ {
+  "name": "dev_url",
+  "patch": {
+   "catalog": {
+    "page.www.home": {
+     "url": "https://www.dataify-dev.com/"
+    }
+   }
+  },
+  "http": 400,
+  "errors": [
+   "catalog.page.www.home.url: 测试环境 dataify-dev.com 不在范围"
+  ],
+  "needle": "dataify-dev.com",
+  "file_unchanged": true,
+  "pass": true
+ }
+]

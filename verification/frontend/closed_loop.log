@@ -1,0 +1,28 @@
+ROOT=/workspace/dataify-health-monitor
+start=2026-12-01 15:39:02 +0800
+GET / -> 200, notice present, bytes=6411
+GET /api/config -> defaults match pinned numbers; registered=57 disabled=0
+POST disable page.www.home -> 200, enabled=False
+CLI catalog (UI still up): home=off mcp=on disabled=1
+probe.select skipped home; probed=45 (home not included)
+CLI evaluate after disable: mcp firing, home absent (same 3-fail ledger)
+Contrast (home re-enabled): both home and mcp firing — not a coincidence
+2 consecutive page failures, default threshold 3: no firing
+POST page_consecutive_failures=2 accepted
+Same 2-fail ledger, threshold 2: mcp firing
+API 4/5=80% success, default min 80%: no rate firing
+Same 4/5 ledger, min success 90%: rate firing (rule id unchanged, number in config)
+illegal page_rate: http=400 unchanged=True pass=True
+illegal page_5xx: http=400 unchanged=True pass=True
+illegal by_line: http=400 unchanged=True pass=True
+illegal open_live: http=400 unchanged=True pass=True
+illegal new_item: http=400 unchanged=True pass=True
+illegal change_line: http=400 unchanged=True pass=True
+illegal dev_url: http=400 unchanged=True pass=True
+All illegal POSTs rejected; config.json SHA unchanged
+GET /api/alerts -> 200
+UI process stopped, port closed
+CLI catalog without UI: same effective config (home off, consec=2, rate=90)
+CLI evaluate without UI: 2-fail ledger still fires under threshold 2
+var/ ledger, outbox, alert_state untouched; no var/config.json
+end=2026-12-01 15:39:03 +0800

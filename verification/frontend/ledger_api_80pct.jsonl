@@ -1,0 +1,5 @@
+{"biz_code": null, "check_id": "api.webapi.search", "error": null, "kind": "api", "latency_ms": null, "location": null, "method": null, "mode": "business", "outcome": "success", "status": 200, "ts": 1796110543.0223017, "url": null}
+{"biz_code": null, "check_id": "api.webapi.search", "error": null, "kind": "api", "latency_ms": null, "location": null, "method": null, "mode": "business", "outcome": "success", "status": 200, "ts": 1796110553.0223017, "url": null}
+{"biz_code": null, "check_id": "api.webapi.search", "error": null, "kind": "api", "latency_ms": null, "location": null, "method": null, "mode": "business", "outcome": "success", "status": 200, "ts": 1796110563.0223017, "url": null}
+{"biz_code": null, "check_id": "api.webapi.search", "error": null, "kind": "api", "latency_ms": null, "location": null, "method": null, "mode": "business", "outcome": "success", "status": 200, "ts": 1796110573.0223017, "url": null}
+{"biz_code": null, "check_id": "api.webapi.search", "error": "fixture", "kind": "api", "latency_ms": null, "location": null, "method": null, "mode": "business", "outcome": "failure", "status": 400, "ts": 1796110583.0223017, "url": null}

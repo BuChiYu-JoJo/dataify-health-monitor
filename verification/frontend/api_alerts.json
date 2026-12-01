@@ -1,0 +1,1 @@
+{"ok": true, "active": {"api.webapi.search": ["api_success_rate_below_80pct_5m"]}, "recent": [{"id": 1, "created_at": 1796110743.1914158, "check_id": "api.webapi.search", "rule": "api_success_rate_below_80pct_5m", "event": "firing", "status": "unsent_no_channel"}]}

@@ -1,0 +1,13 @@
+{
+ "catalog": {
+  "page.www.home": {
+   "enabled": false
+  }
+ },
+ "thresholds": {
+  "api_min_success_rate_pct": 90,
+  "page_consecutive_failures": 2
+ },
+ "updated_at": "2026-12-01T15:39:03+0800",
+ "version": 1
+}

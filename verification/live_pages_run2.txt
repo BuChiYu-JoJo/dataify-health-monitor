@@ -1,0 +1,39 @@
+2026-11-30T23:04:32+08:00
+success                  200      729.0ms GET  https://www.dataify.com/
+success                  200     2232.0ms GET  https://www.dataify.com/products
+success                  200     3023.7ms GET  https://www.dataify.com/products/search
+success                  200     1777.7ms GET  https://www.dataify.com/products/extract
+success                  200      975.6ms GET  https://www.dataify.com/products/map
+failure                  None    8011.7ms GET  https://www.dataify.com/products/serp-api  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     1123.8ms GET  https://www.dataify.com/products/web-scraper
+success                  200     1846.6ms GET  https://www.dataify.com/products/scrapers
+failure                  None    8011.6ms GET  https://www.dataify.com/products/universal-scraping  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     2273.7ms GET  https://www.dataify.com/products/video-scraping
+success                  200      981.6ms GET  https://www.dataify.com/products/video-search
+success                  200     1274.6ms GET  https://www.dataify.com/products/proxies
+success                  200     1027.1ms GET  https://www.dataify.com/products/dataset
+success                  200     2545.7ms GET  https://www.dataify.com/products/dataset/store
+success                  200     1240.0ms GET  https://www.dataify.com/pricing
+failure                  None    8010.7ms GET  https://www.dataify.com/mcp  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     2353.3ms GET  https://doc.dataify.com/
+success                  200     3762.2ms GET  https://doc.dataify.com/llms.txt
+success                  200     2399.0ms GET  https://doc.dataify.com/9576930m0
+success                  200     1626.7ms GET  https://doc.dataify.com/8551317m0
+success                  200     2695.8ms GET  https://doc.dataify.com/8850525m0
+success                  200     1811.0ms GET  https://doc.dataify.com/8826827m0
+success                  200     1259.8ms GET  https://doc.dataify.com/8541042m0
+success                  200     1234.0ms GET  https://doc.dataify.com/9748777m0
+success                  200     2190.1ms GET  https://doc.dataify.com/9299688m0
+success                  200     1237.4ms GET  https://doc.dataify.com/8824839m0
+success                  200     1011.0ms GET  https://doc.dataify.com/8826798m0
+failure                  None   15002.4ms GET  https://dashboard.dataify.com/  [timeout: _ssl.c:1012: The handshake operation timed out]
+success                  200     1171.3ms GET  https://dashboard.dataify.com/login
+failure                  None    8013.2ms GET  https://dashboard.dataify.com/register  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+failure                  None   15014.9ms GET  https://dashboard.dataify.com/quick-start  [timeout: _ssl.c:1012: The handshake operation timed out]
+success                  200     1255.6ms GET  https://dashboard.dataify.com/dashboard/quick-start
+failure                  None    8030.2ms GET  https://dashboard.dataify.com/mcp-config  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     1036.6ms GET  https://dashboard.dataify.com/web-api?tool=search
+failure                  None    8010.0ms GET  https://dashboard.dataify.com/dashboard/api-store  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     4826.7ms GET  https://dashboard.dataify.com/video-api/collect
+summary: {"page:failure": 8, "page:success": 28}
+alerts_emitted=0 (outbox 未配置通道 => unsent_no_channel)

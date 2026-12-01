@@ -1,0 +1,13 @@
+2026-12-01T00:01:22+08:00
+reachable_auth_required  401      744.5ms POST https://aiwebapi.dataify.com/search
+reachable_auth_required  401      843.4ms POST https://aiwebapi.dataify.com/extract
+reachable_auth_required  401      570.8ms POST https://aiwebapi.dataify.com/map
+reachable                200     1327.6ms POST https://scraperapi.dataify.com/request
+reachable                200     1830.1ms POST https://scraperapi.dataify.com/builder
+reachable                200     1126.8ms POST https://webunlocker.dataify.com/request
+failure                  None    8012.5ms POST https://mcp.dataify.com/mcp  [tls_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+reachable                200     1985.9ms GET  https://mcp.dataify.com/sse
+reachable_auth_required  401      660.9ms POST https://aiwebapi.dataify.com/watch/jobs/list
+reachable_auth_required  401      588.7ms POST https://aiwebapi.dataify.com/watch/checks/list
+summary: {"reachability:failure": 1, "reachability:reachable": 4, "reachability:reachable_auth_required": 5}
+alerts_emitted=0 (outbox 未配置通道 => unsent_no_channel)

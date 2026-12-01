@@ -1,0 +1,39 @@
+2026-11-30T22:58:10+08:00
+success                  200     1848.5ms GET  https://www.dataify.com/
+success                  200     1326.8ms GET  https://www.dataify.com/products
+success                  200     2585.9ms GET  https://www.dataify.com/products/search
+failure                  None    8011.0ms GET  https://www.dataify.com/products/extract  [connect_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     6515.9ms GET  https://www.dataify.com/products/map
+failure                  None    8009.5ms GET  https://www.dataify.com/products/serp-api  [connect_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+failure                  None    8010.5ms GET  https://www.dataify.com/products/web-scraper  [connect_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     1592.5ms GET  https://www.dataify.com/products/scrapers
+success                  200     1098.0ms GET  https://www.dataify.com/products/universal-scraping
+success                  200     2227.2ms GET  https://www.dataify.com/products/video-scraping
+success                  200     1106.6ms GET  https://www.dataify.com/products/video-search
+success                  200     1044.1ms GET  https://www.dataify.com/products/proxies
+success                  200     1056.1ms GET  https://www.dataify.com/products/dataset
+success                  200     1206.9ms GET  https://www.dataify.com/products/dataset/store
+failure                  None    8010.5ms GET  https://www.dataify.com/pricing  [connect_error: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)]
+success                  200     1596.5ms GET  https://www.dataify.com/mcp
+success                  200     2580.6ms GET  https://doc.dataify.com/
+success                  200     3918.1ms GET  https://doc.dataify.com/llms.txt
+success                  200     7935.2ms GET  https://doc.dataify.com/9576930m0
+success                  200     3720.9ms GET  https://doc.dataify.com/8551317m0
+success                  200     2189.6ms GET  https://doc.dataify.com/8850525m0
+success                  200     2840.8ms GET  https://doc.dataify.com/8826827m0
+success                  200     2993.2ms GET  https://doc.dataify.com/8541042m0
+success                  200     2383.1ms GET  https://doc.dataify.com/9748777m0
+success                  200     2507.4ms GET  https://doc.dataify.com/9299688m0
+success                  200     1236.3ms GET  https://doc.dataify.com/8824839m0
+success                  200     3508.1ms GET  https://doc.dataify.com/8826798m0
+success                  200     1294.4ms GET  https://dashboard.dataify.com/
+success                  200     2000.1ms GET  https://dashboard.dataify.com/login
+success                  200     1198.1ms GET  https://dashboard.dataify.com/register
+success                  200     1285.3ms GET  https://dashboard.dataify.com/quick-start
+success                  200     2504.7ms GET  https://dashboard.dataify.com/dashboard/quick-start
+success                  200     1186.0ms GET  https://dashboard.dataify.com/mcp-config
+success                  200     1785.9ms GET  https://dashboard.dataify.com/web-api?tool=search
+success                  200     1700.8ms GET  https://dashboard.dataify.com/dashboard/api-store
+failure                  None   15021.1ms GET  https://dashboard.dataify.com/video-api/collect  [timeout: _ssl.c:1012: The handshake operation timed out]
+summary: {"page:failure": 5, "page:success": 31}
+alerts_emitted=0 (outbox 未配置通道 => unsent_no_channel)

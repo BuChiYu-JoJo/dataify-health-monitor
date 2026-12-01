@@ -1,0 +1,142 @@
+{
+  "_doc": "阈值判定夹具。records 由 segments 依次展开：count 条，ts=start+i*step，outcome/status 相同。now 缺省为最后一条 ts。时间单位秒，t0 由测试注入 FakeClock。",
+  "scenarios": [
+    {
+      "name": "page_two_consecutive_failures_no_alert",
+      "kind": "page",
+      "segments": [
+        {"count": 3, "start": 0, "step": 60, "outcome": "success", "status": 200},
+        {"count": 2, "start": 180, "step": 60, "outcome": "failure", "status": null}
+      ],
+      "expect": []
+    },
+    {
+      "name": "page_third_consecutive_failure_alerts",
+      "kind": "page",
+      "segments": [
+        {"count": 3, "start": 0, "step": 60, "outcome": "success", "status": 200},
+        {"count": 3, "start": 180, "step": 60, "outcome": "failure", "status": 404}
+      ],
+      "expect": ["page_consecutive_failures"]
+    },
+    {
+      "name": "page_success_in_between_breaks_streak",
+      "kind": "page",
+      "segments": [
+        {"count": 2, "start": 0, "step": 60, "outcome": "failure", "status": 503},
+        {"count": 1, "start": 120, "step": 60, "outcome": "success", "status": 302},
+        {"count": 2, "start": 180, "step": 60, "outcome": "failure", "status": null}
+      ],
+      "expect": []
+    },
+    {
+      "name": "page_high_failure_ratio_in_5m_but_not_3_consecutive_no_alert",
+      "kind": "page",
+      "segments": [
+        {"count": 2, "start": 0, "step": 30, "outcome": "failure", "status": 500},
+        {"count": 1, "start": 60, "step": 1, "outcome": "success", "status": 200},
+        {"count": 2, "start": 90, "step": 30, "outcome": "failure", "status": 502},
+        {"count": 1, "start": 150, "step": 1, "outcome": "success", "status": 200},
+        {"count": 2, "start": 180, "step": 30, "outcome": "failure", "status": 503},
+        {"count": 1, "start": 240, "step": 1, "outcome": "success", "status": 200},
+        {"count": 2, "start": 270, "step": 15, "outcome": "failure", "status": 500}
+      ],
+      "_note": "5 分钟内 8/11 失败、且 8 条都是 5xx（占比 >> 1%），但最多连续 2 次：页面不按百分比/5xx 占比告警",
+      "expect": []
+    },
+    {
+      "name": "page_5xx_only_counts_toward_consecutive",
+      "kind": "page",
+      "segments": [
+        {"count": 3, "start": 0, "step": 60, "outcome": "failure", "status": 503}
+      ],
+      "expect": ["page_consecutive_failures"]
+    },
+    {
+      "name": "api_success_rate_70pct_alerts",
+      "kind": "api",
+      "segments": [
+        {"count": 3, "start": 0, "step": 10, "outcome": "success", "status": 200},
+        {"count": 1, "start": 30, "step": 1, "outcome": "failure", "status": 429},
+        {"count": 2, "start": 60, "step": 10, "outcome": "success", "status": 200},
+        {"count": 1, "start": 90, "step": 1, "outcome": "failure", "status": null},
+        {"count": 2, "start": 120, "step": 10, "outcome": "success", "status": 200},
+        {"count": 1, "start": 150, "step": 1, "outcome": "failure", "status": 400}
+      ],
+      "expect": ["api_success_rate_below_80pct_5m"]
+    },
+    {
+      "name": "api_success_rate_exactly_80pct_no_alert",
+      "kind": "api",
+      "segments": [
+        {"count": 4, "start": 0, "step": 10, "outcome": "success", "status": 200},
+        {"count": 1, "start": 40, "step": 1, "outcome": "failure", "status": 429},
+        {"count": 4, "start": 50, "step": 10, "outcome": "success", "status": 200},
+        {"count": 1, "start": 90, "step": 1, "outcome": "failure", "status": null}
+      ],
+      "expect": []
+    },
+    {
+      "name": "api_success_rate_85pct_but_3_consecutive_failures_alerts",
+      "kind": "api",
+      "segments": [
+        {"count": 17, "start": 0, "step": 10, "outcome": "success", "status": 200},
+        {"count": 3, "start": 170, "step": 10, "outcome": "failure", "status": null}
+      ],
+      "expect": ["api_consecutive_failures"]
+    },
+    {
+      "name": "api_5xx_three_consecutive_with_ratio_exactly_1pct",
+      "kind": "api",
+      "segments": [
+        {"count": 297, "start": 0, "step": 1, "outcome": "success", "status": 200},
+        {"count": 3, "start": 297, "step": 1, "outcome": "failure", "status": 503}
+      ],
+      "_note": "300 条中 3 条 5xx = 1%，不 >1%：只因连续 3 次 5xx（及连续 3 次失败）告警",
+      "expect": ["api_consecutive_failures", "http_5xx_consecutive"]
+    },
+    {
+      "name": "api_5xx_ratio_2pct_not_consecutive_alerts",
+      "kind": "api",
+      "segments": [
+        {"count": 48, "start": 0, "step": 3, "outcome": "success", "status": 200},
+        {"count": 1, "start": 144, "step": 1, "outcome": "failure", "status": 500},
+        {"count": 48, "start": 147, "step": 3, "outcome": "success", "status": 200},
+        {"count": 1, "start": 291, "step": 1, "outcome": "failure", "status": 502},
+        {"count": 2, "start": 294, "step": 3, "outcome": "success", "status": 200}
+      ],
+      "expect": ["http_5xx_ratio_above_1pct_5m"]
+    },
+    {
+      "name": "api_5xx_ratio_exactly_1pct_no_alert",
+      "kind": "api",
+      "segments": [
+        {"count": 50, "start": 0, "step": 2, "outcome": "success", "status": 200},
+        {"count": 1, "start": 100, "step": 1, "outcome": "failure", "status": 500},
+        {"count": 49, "start": 102, "step": 2, "outcome": "success", "status": 200}
+      ],
+      "expect": []
+    },
+    {
+      "name": "api_failures_outside_5m_window_ignored_for_rate",
+      "kind": "api",
+      "segments": [
+        {"count": 10, "start": 0, "step": 10, "outcome": "failure", "status": 400},
+        {"count": 5, "start": 400, "step": 50, "outcome": "success", "status": 200}
+      ],
+      "now": 700,
+      "_note": "窗口 (400,700] 内只有 4 条成功；早期失败不计入成功率，且已被成功打断",
+      "expect": []
+    },
+    {
+      "name": "api_all_four_rules_fire_together",
+      "kind": "api",
+      "segments": [
+        {"count": 7, "start": 0, "step": 20, "outcome": "success", "status": 200},
+        {"count": 3, "start": 140, "step": 20, "outcome": "failure", "status": 502}
+      ],
+      "expect": ["api_success_rate_below_80pct_5m", "api_consecutive_failures",
+                 "http_5xx_consecutive", "http_5xx_ratio_above_1pct_5m"]
+    }
+  ]
+}

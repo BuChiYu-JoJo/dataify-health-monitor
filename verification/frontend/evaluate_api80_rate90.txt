@@ -1,0 +1,6 @@
+config=/workspace/dataify-health-monitor/verification/frontend/config.json registered=57 disabled=1 thresholds_changed={"api_min_success_rate_pct": 90, "page_consecutive_failures": 2}
+firing api.webapi.search api_success_rate_below_80pct_5m {'log': 'logged_only', 'outbox': 'unsent_no_channel'}
+alerts_emitted=1
+
+STDERR
+WARNING dataify_monitor.alerts ALERT firing api.webapi.search api_success_rate_below_80pct_5m {"at": 1796110743.1914158, "check_id": "api.webapi.search", "detail": {"http_5xx": 0, "min_success_rate_pct": 90, "success": 4, "total": 5, "window_s": 300}, "event": "firing", "kind": "api", "rule": "api_success_rate_below_80pct_5m", "url": "https://aiwebapi.dataify.com/search"}

@@ -28,6 +28,7 @@
 | [监控能力的行业做法](调研/监控能力的行业做法.md) | 先自用再产品化时，监控能力在行业里通常怎么切。 |
 | [AI 监控平台：行业现状与常见架构](调研/AI监控平台行业现状与常见架构.md) | 把「监控 AI 系统」和「用 AI 做监控」分开后的行业架构与代表产品。 |
 | [线上故障监控与及时告警：市场与竞品研究](调研/线上故障监控与及时告警-市场与竞品研究.md) | 可观测与告警值班两层的市场规模、玩家和对照。 |
+| [业内主流编程语言](调研/业内主流编程语言.md) | 监控与后端技术栈选型参考。 |
 
 ## 前期说明
 
@@ -46,11 +47,12 @@
 - [INVENTORY.md](盘点/INVENTORY.md)：2026-11-30 的 12 条产品线接口与主要 UI 业务场景盘点。
 - [catalog.tsv](盘点/catalog.tsv)：文档站目录对照表（TSV）。
 
-## 仓库根目录已有说明
+## 仓库根目录与部署说明
 
-- [README.md](../README.md)：先自用运行健康拨测 v0.1 的结构与用法。
-- [VERIFICATION.md](../VERIFICATION.md)：对着真实产物做的验证记录。
-- [FRONTEND_CHECK.md](../FRONTEND_CHECK.md)：配置前端自检摘要。
+- [README.md](../README.md)：Universal Health Monitor（v1.5）平台架构、功能模块、本地开发与 Docker / systemd 部署总览。
+- [PULSEDECK_CUTOVER_GUIDE.md](../deploy/PULSEDECK_CUTOVER_GUIDE.md)：PulseDeck → Universal Health Monitor 分批切流与退役操作手册。
+- [VERIFICATION.md](../VERIFICATION.md)：早期版本对着真实产物做的验证记录。
+- [FRONTEND_CHECK.md](../FRONTEND_CHECK.md)：早期配置前端自检摘要。
 - [AGY_BRIEF.md](../AGY_BRIEF.md)：第一版实现任务说明。
 - [AGY_CONTINUE.md](../AGY_CONTINUE.md)：无凭证可达性对「HTTP 200 + 业务 401/403 信封」的分类修正说明。
-- [AGY_FRONTEND.md](../AGY_FRONTEND.md)：配置前端的开工说明。
+- [AGY_FRONTEND.md](../AGY_FRONTEND.md)：早期配置前端的开工说明。

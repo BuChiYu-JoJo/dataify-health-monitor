@@ -15,7 +15,7 @@ from dataify_monitor.ui import make_server
 @pytest.fixture
 def ui(tmp_path, _isolated_config):
     outbox, state = tmp_path / "o.sqlite", tmp_path / "alert_state.json"
-    srv = make_server("127.0.0.1", 0, str(_isolated_config), str(outbox), str(state))
+    srv = make_server("127.0.0.1", 0, str(_isolated_config), str(outbox), str(state), web_dist_dir=None)
     th = threading.Thread(target=srv.serve_forever, daemon=True)
     th.start()
     yield srv.server_address[1], outbox, state

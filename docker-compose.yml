@@ -1,0 +1,34 @@
+services:
+  health-monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # 如需在容器内运行 L3 Playwright 浏览器渲染探针，改为 "true"
+        INSTALL_PLAYWRIGHT: "false"
+    container_name: universal-health-monitor
+    restart: unless-stopped
+    ports:
+      # 建议仅绑定本机 127.0.0.1，由 Nginx HTTPS 反代对外提供团队内网访问；
+      # 若直接在内网裸跑，可改为 "8765:8765"
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - ./var:/app/var
+    environment:
+      TZ: Asia/Shanghai
+      # 可选：自定义静态密钥加密主密钥与 Session 签名密钥（不填时自动在 ./var 生成 0600 密钥文件）
+      # MONITOR_MASTER_KEY: "replace-with-strong-random-passphrase"
+      # MONITOR_SESSION_SECRET: "replace-with-strong-random-session-secret"
+    command:
+      - python
+      - -m
+      - dataify_monitor
+      - ui
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8765"
+      - --allow-non-loopback
+      - --auth-required
+      - --retention-days
+      - "30"

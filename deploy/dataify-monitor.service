@@ -1,0 +1,27 @@
+# Linux systemd 服务模板：三轨健康监控守护进程（页面 + 同步金丝雀 + 异步采集金丝雀）
+#
+# 部署步骤（Linux 服务器）：
+#   1. 将仓库拷贝至 /opt/dataify-health-monitor
+#   2. cp .env.example .env && chmod 600 .env && vim .env
+#   3. cp profiles/canary-default.json var/config.json   # 推荐：停用 SPA 重复空壳路由
+#   4. sudo cp deploy/dataify-monitor.service /etc/systemd/system/
+#   5. sudo systemctl daemon-reload && sudo systemctl enable --now dataify-monitor
+#   6. 查看日志：journalctl -u dataify-monitor -f
+
+[Unit]
+Description=Dataify Health Monitor Watch Daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/dataify-health-monitor
+EnvironmentFile=/opt/dataify-health-monitor/.env
+ExecStart=/usr/bin/python3 -m dataify_monitor watch --enable-canary --enable-async --config /opt/dataify-health-monitor/var/config.json --policy /opt/dataify-health-monitor/var/canary_policy.json --db /opt/dataify-health-monitor/var/monitor.sqlite --outbox /opt/dataify-health-monitor/var/outbox.sqlite
+Restart=always
+RestartSec=10
+TimeoutStopSec=30
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

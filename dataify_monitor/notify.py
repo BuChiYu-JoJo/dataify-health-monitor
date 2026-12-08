@@ -90,6 +90,7 @@ class OutboxSink:
         self.db.commit()
         self.channel = channel
         self.clock = clock
+        self.last_row_id: int | None = None
 
     def _now(self, alert: Alert) -> float:
         return self.clock.now() if self.clock else alert.at
@@ -107,13 +108,31 @@ class OutboxSink:
                 status, delivered_at = STATUS_SENT, now
             else:
                 status = STATUS_SEND_FAILED
-        self.db.execute(
+                error = error or getattr(self.channel, "last_response", None)
+        cur = self.db.execute(
             "INSERT INTO outbox(created_at, check_id, rule, event, payload, status,"
             " channel, delivered_at, error) VALUES (?,?,?,?,?,?,?,?,?)",
             (now, alert.check_id, alert.rule, alert.event, alert.payload(), status,
              channel_name, delivered_at, error))
+        self.last_row_id = cur.lastrowid
         self.db.commit()
         return status
+
+    def update_batch_delivery(self, row_ids: list[int], status: str, *,
+                              channel_name: str | None = None,
+                              delivered_at: float | None = None,
+                              error: str | None = None) -> None:
+        if not row_ids:
+            return
+        placeholders = ",".join("?" for _ in row_ids)
+        self.db.execute(
+            f"UPDATE outbox SET status=?, channel=?, delivered_at=?, error=? WHERE id IN ({placeholders})",
+            [status, channel_name, delivered_at, error, *row_ids],
+        )
+        self.db.commit()
+
+    def close(self) -> None:
+        self.db.close()
 
     def rows(self) -> list[dict]:
         cur = self.db.execute("SELECT * FROM outbox ORDER BY id")

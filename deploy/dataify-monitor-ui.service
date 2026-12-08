@@ -1,0 +1,21 @@
+# Linux systemd 服务模板：内部配置与预算控制 Web UI（默认仅绑 127.0.0.1:8765）
+#
+# 推荐访问方式（二选一）：
+#   A. SSH 端口转发（最安全，零暴露）：ssh -L 8765:127.0.0.1:8765 user@your-linux-host
+#   B. 内网 Nginx 反代 + BasicAuth / 内网 SSO（仅监听 127.0.0.1:8765，由 Nginx 鉴权）
+
+[Unit]
+Description=Dataify Health Monitor Config & Budget UI
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/dataify-health-monitor
+EnvironmentFile=/opt/dataify-health-monitor/.env
+ExecStart=/usr/bin/python3 -m dataify_monitor ui --host 127.0.0.1 --port 8765 --config /opt/dataify-health-monitor/var/config.json --policy /opt/dataify-health-monitor/var/canary_policy.json --db /opt/dataify-health-monitor/var/monitor.sqlite --outbox /opt/dataify-health-monitor/var/outbox.sqlite
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,26 @@
+{
+ "catalog": {
+  "page.dash.api-store": {
+   "enabled": false,
+   "notes": "SPA 壳路由且正式站实际路径为 /api-store；停用以避免与 /quick-start 重复假绿"
+  },
+  "page.dash.dashboard.quick-start": {
+   "enabled": false,
+   "notes": "SPA 重复写法，正式站实测为 /quick-start；停用避免重复探测同一静态壳"
+  },
+  "page.dash.mcp-config": {
+   "enabled": false,
+   "notes": "未登录 SPA 壳均回落 index.html；由 api.mcp.http 金丝雀探针做真实业务检测"
+  },
+  "page.dash.video-api.collect": {
+   "enabled": false,
+   "notes": "未登录 SPA 壳；由 api.video.builder 异步金丝雀做真实业务检测"
+  },
+  "page.dash.web-api.search": {
+   "enabled": false,
+   "notes": "未登录 SPA 壳；由 api.webapi.search 金丝雀做真实业务检测"
+  }
+ },
+ "thresholds": {},
+ "version": 1
+}
